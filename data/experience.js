@@ -7,10 +7,10 @@ const experience = [
     location: 'Gurugram, India',
     roles: [
       {
-        title: 'Head of Customer Success',
+        title: 'Senior Growth Manager | Leading Customer Success, Performance Marketing',
         duration: 'May 2026 – Present',
         points: [
-          'Lead Customer Success across <strong>Enterprise and D2C tiers</strong>, including a book of <strong>12 enterprise accounts</strong>; set CSM cadences, monthly business reviews and a weekly leadership update.',
+          'Lead Customer Success for the performance-marketing business end to end, across <strong>Enterprise and D2C tiers</strong>, including a book of <strong>12 enterprise accounts</strong>; set CSM cadences, monthly business reviews and a weekly leadership update.',
           'Turning what worked across accounts into <strong>standard performance playbooks</strong>: decision trees built with product so every business goal (share, ROAS, launch) has a v1 playbook.',
           'Built <strong>GobsIQ</strong> with my team, an AI agent that answers ad hoc performance questions (root causes, reports, data asks) so CSMs spend their time on strategy.',
           'Set up <strong>severity-tiered monitoring and alerting</strong> for automation, Rank Agent and ruleset failures, so issues reach the right CSM before the brand notices.',
@@ -22,7 +22,7 @@ const experience = [
         title: 'Senior Growth Manager | Growth, Performance Marketing & GTM',
         duration: 'May 2025 – May 2026',
         points: [
-          'Built the performance-marketing business line from zero and scaled it to <strong>₹1 Cr ARR</strong> and <strong>150 brands</strong>.',
+          'Built the performance-marketing business line from zero and scaled it to <strong>₹10 Cr ARR</strong> and <strong>150 brands</strong>.',
           'Managed a <strong>16-member cross-functional team</strong> across performance operations, analytics and growth.',
           'Oversaw growth strategy for enterprise and D2C portfolios managing <strong>₹250 Cr+ in monthly ad budgets</strong> across quick commerce and e-commerce.',
           'Launched performance analytics, share-of-voice measurement, rules-based automation, automated bidding and <strong>Rank Agents</strong> with product and engineering; hyperlocal campaigns and rank agents improved ROAS by <strong>90%</strong> for a large FMCG brand.',
