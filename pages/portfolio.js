@@ -1,7 +1,7 @@
 import PortfolioCard from '../components/PortfolioCard';
 
 const gobblecubeStats = [
-  { value: '₹1 Cr', label: 'ARR, built from zero' },
+  { value: '₹10 Cr', label: 'ARR, built from zero' },
   { value: '150', label: 'brands on the platform' },
   { value: '₹250 Cr+', label: 'monthly ad budgets supported' },
   { value: '16', label: 'people on the team I led' },
@@ -12,7 +12,7 @@ const gobblecubeWork = [
     title: 'Building the Performance Marketing Vertical',
     bullets: [
       'Shaped the strategy, go-to-market motion, customer proposition and operating model for a new product line.',
-      'Scaled it to ₹1 Cr ARR and 150 brands across enterprise FMCG and D2C.',
+      'Scaled it to ₹10 Cr ARR and 150 brands across enterprise FMCG and D2C.',
       'Built a product-led motion for D2C brands that turns self-serve adoption into upsell.',
       'Built and led a 16-member cross-functional team across performance operations, analytics and growth, supporting ₹250 Cr+ in monthly ad budgets.',
     ],
@@ -108,7 +108,7 @@ export default function Portfolio() {
           <h3 className="text-2xl font-bold mb-2 mt-8">GobbleCube (2025 – Present)</h3>
           <p className="text-gray-600 mb-6 max-w-3xl">
             Performance marketing for FMCG and D2C brands on Blinkit, Instamart, Zepto, Amazon and Flipkart.
-            Senior Growth Manager from May 2025; Head of Customer Success since May 2026.
+            Senior Growth Manager since May 2025; leading Customer Success for performance marketing since May 2026.
           </p>
 
           <dl className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
