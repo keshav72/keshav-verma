@@ -23,7 +23,7 @@ export default function AboutSection() {
               className="object-cover w-full h-full"
             />
           </div>
-          <p className="mt-6 text-lg font-semibold">Head of Customer Success, GobbleCube</p>
+          <p className="mt-6 text-lg font-semibold">Senior Growth Manager, GobbleCube</p>
           <p className="text-gray-500">Gurugram, India</p>
         </motion.div>
 
@@ -36,16 +36,16 @@ export default function AboutSection() {
           <h1 className="text-4xl font-bold mb-6">About Me</h1>
 
           <p className="text-lg leading-relaxed mb-4">
-            I lead <strong>Customer Success at GobbleCube</strong>, a performance-marketing platform that helps
+            I'm a Senior Growth Manager at <strong>GobbleCube</strong>, where I lead Customer Success for performance marketing. GobbleCube is a performance-marketing platform that helps
             FMCG and D2C brands grow on quick commerce and e-commerce: Blinkit, Instamart, Zepto, Amazon and
             Flipkart. My team runs performance marketing for enterprise and D2C portfolios that together manage{' '}
             <strong>₹250 Cr+ in monthly ad budgets</strong>.
           </p>
 
           <p className="text-lg leading-relaxed mb-4">
-            I joined in May 2025 as Senior Growth Manager to build the performance-marketing line from zero. It
-            grew to <strong>₹1 Cr ARR and 150 brands</strong>, and in May 2026 I moved up to lead Customer
-            Success.
+            I joined in May 2025 to build the performance-marketing line from zero. It grew to{' '}
+            <strong>₹10 Cr ARR and 150 brands</strong>, and since May 2026 I have led Customer Success for the
+            performance-marketing business end to end.
           </p>
 
           <p className="text-lg leading-relaxed mb-4">
